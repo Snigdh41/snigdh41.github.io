@@ -1,3 +1,4 @@
+import { logSecretsInsight } from "./logSecretsInsight";
 import { uniqueInsight } from "./uniqueInsight";
 import { supplyInsight } from "./supplyInsight";
 import { auditInsight } from "./auditInsight";
@@ -6,6 +7,7 @@ import { retryInsight } from "./retryInsight";
 import { agentLabInsight } from "./agentLabInsight";
 
 export const newInsights = [
+  logSecretsInsight,
   uniqueInsight,
   supplyInsight,
   auditInsight,
